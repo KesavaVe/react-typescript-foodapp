@@ -1,0 +1,48 @@
+.report-page {
+  padding: 20px;
+  background: #f5f7fa;
+  min-height: 100vh;
+  margin-top: 30px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Chart */
+.chart-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+}
+
+/* Details */
+.details {
+  margin-top: 30px;
+}
+
+.details h2 {
+  margin-bottom: 15px;
+}
+
+/* Items */
+.item-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.item-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.item-card:hover {
+  transform: translateY(-5px);
+}

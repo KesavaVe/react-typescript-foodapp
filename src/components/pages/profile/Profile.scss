@@ -1,0 +1,71 @@
+.profile-page {
+  padding: 20px;
+  background: #f5f7fa;
+//   min-height: 100vh;
+  margin-top: 30px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile-container {
+  max-width: 800px;
+  margin: auto;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+}
+
+/* Profile Card */
+.profile-card {
+  flex: 1;
+  text-align: center;
+}
+
+.profile-card img {
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* Details Card */
+.details-card {
+  flex: 2;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.form-group input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Button */
+.btn.save {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px;
+  background: #1890ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn.save:hover {
+  opacity: 0.9;
+}

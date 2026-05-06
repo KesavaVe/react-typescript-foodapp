@@ -1,0 +1,40 @@
+.sidebar {
+  width: 220px;
+  height: calc(100vh - 60px);
+  background: #111827;
+  color: white;
+  position: fixed;
+  top: 60px;
+  left: -220px;
+  transition: 0.3s;
+
+  &.open {
+    left: 0;
+  }
+
+  .title {
+    padding: 15px;
+    font-size: 18px;
+    color: aliceblue;
+    border-bottom: 1px solid #374151;
+  }
+
+  ul li {
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+  list-style: none;
+}
+
+ul li:hover {
+  background: rgba(91, 91, 204, 0.119);
+}
+
+/* Active Highlight */
+ul li.active {
+  background: rgba(74, 74, 225, 0.119);
+  color: white;
+  font-weight: 600;
+}
+}

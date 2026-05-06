@@ -1,0 +1,104 @@
+$primary: #4f46e5;
+$secondary: #6366f1;
+$bg: #f3f4f6;
+$text: #111827;
+
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, $primary, $secondary);
+
+  .login-card {
+    background: white;
+    padding: 2rem;
+    width: 350px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+
+    h2 {
+      margin-bottom: 0.3rem;
+      color: $text;
+    }
+
+    .subtitle {
+      font-size: 0.9rem;
+      color: gray;
+      margin-bottom: 1.5rem;
+    }
+
+    .input-group {
+      text-align: left;
+      margin-bottom: 1rem;
+
+      label {
+        font-size: 0.85rem;
+        color: $text;
+      }
+
+      input {
+        width: 100%;
+        padding: 0.6rem;
+        margin-top: 0.3rem;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        outline: none;
+        transition: 0.3s;
+
+        &:focus {
+          border-color: $primary;
+          box-shadow: 0 0 5px rgba(79, 70, 229, 0.3);
+        }
+      }
+    }
+
+    .actions {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 1rem;
+
+      a {
+        font-size: 0.8rem;
+        color: $primary;
+        text-decoration: none;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 0.7rem;
+      border: none;
+      background: $primary;
+      color: white;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+
+      &:hover {
+        background: $secondary;
+      }
+    }
+
+    .register-text {
+      margin-top: 1rem;
+      font-size: 0.85rem;
+
+      a {
+        color: $primary;
+        font-weight: 600;
+        text-decoration: none;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}

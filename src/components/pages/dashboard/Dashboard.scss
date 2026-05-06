@@ -1,0 +1,60 @@
+
+
+.dashboard {
+  padding: 20px;
+  margin-top: 30px;
+  overflow-y: auto;
+ // adjust if sidebar exists
+
+  .section {
+    margin-bottom: 30px;
+
+    h2 {
+      margin-bottom: 15px;
+      color: #111827;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+
+      @media (max-width: 768px) {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      @media (max-width: 480px) {
+        grid-template-columns: repeat(1, 1fr);
+      }
+
+      .card {
+        background: white;
+        border-radius: 12px;
+        padding: 10px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        transition: 0.3s;
+
+        &:hover {
+          transform: translateY(-5px);
+        }
+
+        img {
+          width: 100%;
+          height: 120px;
+          object-fit: cover;
+          border-radius: 10px;
+        }
+
+        h4 {
+          margin: 10px 0 5px;
+        }
+
+        p {
+          color: #4f46e5;
+          font-weight: bold;
+        }
+      }
+    }
+  }
+}
